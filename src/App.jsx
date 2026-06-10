@@ -6,7 +6,7 @@ function App() {
       {/* Background radial gradients for a modern look */}
       <div className="absolute top-0 left-1/4 w-[500px] h-[500px] bg-indigo-500/5 rounded-full blur-3xl -z-10"></div>
       <div className="absolute bottom-0 right-1/4 w-[500px] h-[500px] bg-purple-500/5 rounded-full blur-3xl -z-10"></div>
-      
+
       {/* Decorative subtle dot pattern background */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#0f172a_1px,transparent_1px),linear-gradient(to_bottom,#0f172a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] opacity-30 -z-10"></div>
 
@@ -30,7 +30,7 @@ function App() {
           <Carta nombre="José" rol="Diseñador" />
           <Carta nombre="Pedro" rol="Desarrollador" />
           <Carta nombre="María" rol="Tester" />
-          <Carta nombre="Luisa" rol="Gerente" />
+          <Carta nombre="Cinto" />
         </div>
       </div>
     </div>
